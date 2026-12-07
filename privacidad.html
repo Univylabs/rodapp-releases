@@ -16,7 +16,7 @@
     <hr class="rule">
 
     <h1>Política de Privacidad</h1>
-    <p class="meta">Última actualización: 13 de noviembre de 2026</p>
+    <p class="meta">Última actualización: 7 de diciembre de 2026</p>
 
     <p>En RodaApp nos tomamos en serio tu privacidad. Esta política explica de forma clara
       qué datos recolectamos, para qué los usamos, con quién los compartimos y qué derechos
@@ -54,8 +54,27 @@
         tu cuenta.</li>
       <li><strong>Ubicación aproximada:</strong> la ciudad y la zona en la que rodás, para
         el matching por cercanía. Convertimos la ciudad o zona en coordenadas aproximadas
-        (ver terceros más abajo). No accedemos al GPS de tu dispositivo ni conocemos tu
-        ubicación exacta, y no la mostramos exacta a otros usuarios.</li>
+        (ver terceros más abajo). Esta ubicación no sale del GPS de tu dispositivo ni es
+        exacta, y no la mostramos exacta a otros usuarios. La excepción son los puntos de
+        encuentro que carga el organizador de una rodada (ver más abajo): son lugares elegidos
+        a propósito, exactos, y los ven todos los usuarios.</li>
+      <li><strong>Ubicación aproximada del teléfono (opcional):</strong> la primera vez que
+        tocás un buscador de lugares, por ejemplo al armar una rodada, te pedimos permiso para
+        usar la ubicación aproximada de tu teléfono (no la precisa) y sugerirte lugares de
+        encuentro cerca tuyo. No la guardamos asociada a tu cuenta ni en tu dispositivo: solo
+        vive en la memoria de la app hasta 10 minutos. Para buscar la enviamos redondeada
+        (~2 km) a nuestro servidor y a openrouteservice (HeiGIT, Alemania). Para no repetir
+        consultas, nuestro servidor guarda por 24 horas el texto buscado junto con esa zona
+        redondeada y el resultado, sin vincularlos a tu cuenta. Si no das el permiso, la
+        búsqueda usa la zona de tu perfil. Podés cambiar el permiso cuando quieras desde los
+        ajustes del teléfono.</li>
+      <li><strong>Texto del buscador de lugares:</strong> lo que escribís en el buscador de
+        lugares se envía a openrouteservice (HeiGIT) para obtener las sugerencias y se guarda
+        24 horas en nuestro servidor, sin vincularlo a tu cuenta.</li>
+      <li><strong>Recorrido de las rodadas:</strong> si organizás una rodada, los puntos de
+        encuentro, paradas, pasos y la llegada que cargues (nombre, dirección, ubicación exacta
+        en el mapa, hora y nota) son públicos: los ven todos los usuarios de la app, no solo
+        los anotados. Cargá solo lugares que quieras compartir (por ejemplo, evitá tu casa).</li>
       <li><strong>Datos deportivos y de actividad física:</strong> peso, altura, horas
         semanales, disciplinas y tu nivel o ritmo. Peso y altura son datos de salud; los
         recolectamos solo para mejorar la calidad del matching, nunca los usamos con fines
@@ -75,6 +94,11 @@
         de voz ni ningún otro análisis automático de su contenido.</li>
       <li><strong>Identificador de dispositivo:</strong> un token de notificaciones push,
         para poder enviarte avisos de nuevos Connect, Rodemos y mensajes.</li>
+      <li><strong>Información técnica y de errores:</strong> errores, rendimiento y registros
+        de la app, asociados solo a tu identificador interno de cuenta, sin email, sin nombre,
+        sin mensajes y sin dirección IP. Filtramos los datos personales antes de enviarlos. Los
+        usamos para detectar y corregir fallas, y se conservan según el plazo de retención de
+        nuestro plan de Sentry.</li>
     </ul>
 
     <h2 id="uso">Cómo usamos tus datos</h2>
@@ -100,7 +124,8 @@
         solo para revisar abusos y moderar la comunidad. Revisamos cada reporte dentro de
         las <strong>48 horas</strong> de recibido.</li>
       <li><strong>Con proveedores terceros</strong> que procesan datos por nuestra cuenta y
-        bajo nuestras instrucciones, solo para prestarte el servicio.</li>
+        bajo nuestras instrucciones, solo para prestarte el servicio: Supabase, Firebase Cloud
+        Messaging, Sentry, openrouteservice (HeiGIT), CARTO, Open-Meteo y Nominatim (OpenStreetMap).</li>
     </ul>
     <p><strong>No vendemos tus datos.</strong> No comercializamos tu información personal
       con anunciantes ni terceros con fines publicitarios.</p>
@@ -113,6 +138,20 @@
         (nuevos Connect o mensajes).</li>
       <li><strong>Nominatim / OpenStreetMap</strong> — geocoding, para convertir la ciudad
         o zona en coordenadas aproximadas.</li>
+      <li><strong>openrouteservice (HeiGIT)</strong> — búsqueda de lugares (le enviamos el
+        texto que escribís y tu ubicación aproximada, redondeada a ~2 km, para ordenar los
+        resultados: la de tu teléfono si diste el permiso, o la zona de tu perfil) y cálculo
+        de la ruta de una rodada (le enviamos las coordenadas de sus puntos).</li>
+      <li><strong>CARTO</strong> — mapas. Para dibujar el mapa de una rodada, tu dispositivo
+        pide las imágenes del mapa a sus servidores, que reciben tu dirección IP y la zona del
+        mapa que mirás.</li>
+      <li><strong>Open-Meteo</strong> — clima de una rodada. Le enviamos las coordenadas de
+        la rodada y su fecha. La consulta sale desde tu dispositivo, así que Open-Meteo también
+        recibe tu dirección IP.</li>
+      <li><strong>Sentry</strong> (Functional Software, Inc., servidores en EE. UU.) —
+        errores, rendimiento y registros de la app, asociados solo a tu identificador interno
+        de cuenta, sin email, sin nombre, sin mensajes y sin dirección IP. Los datos personales
+        se filtran antes de enviarlos.</li>
     </ul>
 
     <h2 id="retencion">Retención y borrado de cuenta</h2>
@@ -121,7 +160,9 @@
       <a href="eliminar-cuenta.html">Eliminación de cuenta</a> si ya la desinstalaste— se
       eliminan tu perfil, tus Rodemos, tus Connect y todos los mensajes de esas conversaciones
       (incluidos los de la otra persona), las rodadas que organizás junto con su chat grupal
-      y sus inscriptos, tus fotos y tus bloqueos.</p>
+      y sus inscriptos, tus fotos y tus bloqueos. Los registros técnicos que recibe Sentry no
+      se borran con la cuenta: se eliminan según el plazo de retención de nuestro plan de
+      Sentry.</p>
 
     <p>Si eliminás un mensaje para todos, deja de mostrarse en la conversación. Su contenido puede conservarse en nuestros sistemas y usarse como evidencia si alguien lo reporta.</p>
 
