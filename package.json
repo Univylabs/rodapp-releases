@@ -1,0 +1,8 @@
+{
+  "name": "rodapp-sitio",
+  "private": true,
+  "description": "Sitio público de RodaApp (descargar, privacidad, eliminar cuenta)",
+  "scripts": {
+    "deploy:sitio": "bash scripts/deploy-sitio.sh"
+  }
+}
