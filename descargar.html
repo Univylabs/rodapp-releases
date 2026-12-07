@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bajate RodaApp</title>
+  <meta name="description" content="Encontrá con quién salir a rodar. Bajate RodaApp para Android o iPhone.">
+  <meta name="theme-color" content="#0B1342">
+  <link rel="canonical" href="https://univylabs.github.io/rodapp-releases/descargar">
+  <link rel="icon" type="image/svg+xml" href="img/rodaapp-logo.svg">
+
+  <!-- Vista previa al compartir (WhatsApp, Instagram, X). URLs absolutas. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RodaApp">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="RodaApp">
+  <meta property="og:description" content="Encontrá con quién salir a rodar">
+  <meta property="og:url" content="https://univylabs.github.io/rodapp-releases/descargar">
+  <meta property="og:image" content="https://univylabs.github.io/rodapp-releases/img/og-descargar.png">
+  <meta property="og:image:secure_url" content="https://univylabs.github.io/rodapp-releases/img/og-descargar.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo de RodaApp: dos ruedas de bicicleta entrelazadas">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RodaApp">
+  <meta name="twitter:description" content="Encontrá con quién salir a rodar">
+  <meta name="twitter:image" content="https://univylabs.github.io/rodapp-releases/img/og-descargar.png">
+
+  <style>
+    /* Página de descarga de RodaApp. Sin dependencias externas: todo inline
+       salvo el logo, el QR y la imagen de vista previa (img/). */
+    :root {
+      --fondo:  #0B1342;  /* azul de la marca */
+      --txt:    #F2F1FA;  /* texto principal (contraste ~16:1 sobre el fondo) */
+      --menta:  #9EE6CB;  /* rueda izquierda del logo; fondo de los botones */
+      --lila:   #B8B5FF;  /* rueda derecha del logo; links secundarios (~9:1) */
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      background: var(--fondo);
+      color: var(--txt);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+    main {
+      width: 100%;
+      max-width: 360px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 28px;
+    }
+    h1 { margin: 0; line-height: 0; }
+    h1 img { width: 220px; height: auto; display: block; }
+    .lema {
+      margin: 0;
+      font-size: 1.375rem;
+      line-height: 1.35;
+      font-weight: 700;
+    }
+    .botones {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .boton {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 56px;
+      padding: 14px 20px;
+      border-radius: 14px;
+      background: var(--menta);
+      color: var(--fondo);           /* ~12:1 sobre la menta */
+      font-size: 1.125rem;
+      font-weight: 800;
+      text-decoration: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .boton:active { transform: scale(0.98); }
+    .boton:focus-visible,
+    .alt:focus-visible {
+      outline: 3px solid var(--txt);
+      outline-offset: 3px;
+    }
+    .alt {
+      display: inline-block;
+      min-height: 48px;              /* área táctil cómoda aunque se vea chico */
+      line-height: 48px;
+      padding: 0 8px;
+      color: var(--lila);
+      font-size: 0.9375rem;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .qr {
+      margin: 0;
+      padding: 12px;
+      background: #fff;
+      border-radius: 12px;
+      line-height: 0;
+    }
+    .qr img { width: 168px; height: 168px; display: block; }
+
+    /* Qué se muestra según el dispositivo (lo decide el script de abajo).
+       Sin JS no hay data-plataforma: se ven los dos botones y el QR. */
+    .alt { display: none; }
+    [data-plataforma="android"] #btn-appstore,
+    [data-plataforma="android"] .qr,
+    [data-plataforma="ios"] #btn-play,
+    [data-plataforma="ios"] .qr { display: none; }
+    [data-plataforma="android"] #alt-play { display: inline-block; }
+    [data-plataforma="ios"][data-app-social] #alt-safari { display: inline-block; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1><img src="img/rodaapp-logo.svg" alt="RodaApp" width="288" height="172"></h1>
+    <p class="lema">Encontrá con quién salir a rodar</p>
+
+    <div class="botones">
+      <!-- Los href de acá son el caso sin JS. El script los reemplaza por los
+           links con campaña. Ningún salto a la tienda es automático: solo
+           cuando la persona toca un botón. -->
+      <a class="boton" id="btn-play" href="https://play.google.com/store/apps/details?id=com.rodapp.app">Bajala en Google Play</a>
+      <a class="boton" id="btn-appstore" href="https://apps.apple.com/ar/app/rodaapp/id6834082339?mt=8">Bajala en el App Store</a>
+    </div>
+
+    <a class="alt" id="alt-play" href="https://play.google.com/store/apps/details?id=com.rodapp.app">¿No abre? Abrir en Google Play</a>
+    <a class="alt" id="alt-safari" href="x-safari-https://apps.apple.com/ar/app/rodaapp/id6834082339?mt=8">¿No abre? Abrir en Safari</a>
+
+    <!-- QR estático a https://univylabs.github.io/rodapp-releases/descargar
+         (sin ?o=). Para una campaña, ver el README. -->
+    <figure class="qr">
+      <img src="img/qr-descargar.svg" alt="Código QR para abrir esta página en el teléfono" width="168" height="168">
+    </figure>
+  </main>
+
+  <script>
+  (function () {
+    'use strict';
+
+    // ── Constantes ─────────────────────────────────────────────────────
+    var PAQUETE_ANDROID = 'com.rodapp.app';
+    var APP_STORE_URL = 'https://apps.apple.com/ar/app/rodaapp/id6834082339';
+    // Provider token de App Store Connect (parámetro pt= de los links de
+    // campaña de Apple). Todavía no existe: vacío = no se manda y el link
+    // funciona igual, solo que App Store Connect no atribuye la campaña.
+    var APP_STORE_PT = '';
+    // Esquema de campaña para Google Play (Install Referrer):
+    //   utm_source=<o>  utm_medium=descargar  utm_campaign=<o>
+    // <o> es de dónde vino la persona (ig_bio, qr_bici...); el medium fijo
+    // "descargar" dice que pasó por esta página.
+    var UTM_MEDIUM = 'descargar';
+
+    // ── Campaña (?o=) ──────────────────────────────────────────────────
+    // Solo minúsculas, números, _ y -, hasta 30. Cualquier otra cosa: "directo".
+    var o = null;
+    try { o = new URLSearchParams(window.location.search).get('o'); } catch (e) { o = null; }
+    if (!o || !/^[a-z0-9_-]{1,30}$/.test(o)) { o = 'directo'; }
+
+    // ── Links a las tiendas ────────────────────────────────────────────
+    var referrer = 'utm_source=' + o + '&utm_medium=' + UTM_MEDIUM + '&utm_campaign=' + o;
+    var playHttps = 'https://play.google.com/store/apps/details?id=' + PAQUETE_ANDROID +
+      '&referrer=' + encodeURIComponent(referrer);
+    // intent:// abre la app de Play Store aunque el navegador no sepa qué
+    // hacer con market://. Si no puede, el navegador usa browser_fallback_url.
+    var playIntent = 'intent://details?id=' + PAQUETE_ANDROID +
+      '&referrer=' + encodeURIComponent(referrer) +
+      '#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=' +
+      encodeURIComponent(playHttps) + ';end';
+    var appStore = APP_STORE_URL + '?ct=' + encodeURIComponent(o) + '&mt=8' +
+      (APP_STORE_PT ? '&pt=' + encodeURIComponent(APP_STORE_PT) : '');
+
+    // ── Detección del dispositivo ──────────────────────────────────────
+    var ua = navigator.userAgent || '';
+    var esAndroid = /Android/i.test(ua);
+    // iPadOS 13+ se presenta como Mac; se distingue por la pantalla táctil.
+    var esIOS = /iPhone|iPad|iPod/i.test(ua) ||
+      (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    // Navegador interno de Instagram / Facebook / Messenger.
+    var enAppSocial = /Instagram|FBAN|FBAV|FB_IAB|FBIOS/i.test(ua);
+
+    var raiz = document.documentElement;
+    raiz.setAttribute('data-plataforma', esAndroid ? 'android' : (esIOS ? 'ios' : 'otro'));
+    if (enAppSocial) { raiz.setAttribute('data-app-social', ''); }
+
+    // Solo se tocan href (setAttribute), nunca innerHTML con datos de la URL.
+    document.getElementById('btn-play').setAttribute('href', esAndroid ? playIntent : playHttps);
+    document.getElementById('alt-play').setAttribute('href', playHttps);
+    document.getElementById('btn-appstore').setAttribute('href', appStore);
+    // x-safari-https:// le pide a iOS (17+) abrir el link en Safari, para
+    // cuando el navegador interno de Instagram no deja pasar al App Store.
+    document.getElementById('alt-safari').setAttribute('href', 'x-safari-' + appStore);
+  })();
+  </script>
+</body>
+</html>
