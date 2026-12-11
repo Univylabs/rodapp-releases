@@ -16,7 +16,7 @@
     <hr class="rule">
 
     <h1>Política de Privacidad</h1>
-    <p class="meta">Última actualización: 7 de diciembre de 2026</p>
+    <p class="meta">Última actualización: 11 de diciembre de 2026</p>
 
     <p>En RodaApp nos tomamos en serio tu privacidad. Esta política explica de forma clara
       qué datos recolectamos, para qué los usamos, con quién los compartimos y qué derechos
@@ -68,6 +68,18 @@
         redondeada y el resultado, sin vincularlos a tu cuenta. Si no das el permiso, la
         búsqueda usa la zona de tu perfil. Podés cambiar el permiso cuando quieras desde los
         ajustes del teléfono.</li>
+      <li><strong>Ubicación aproximada por dirección IP:</strong> cuando usás un buscador de
+        lugares y la app no nos manda ninguna zona (por ejemplo, si no diste el permiso de
+        ubicación y no tenés zona en tu perfil), nuestro servidor estima tu ciudad aproximada a
+        partir de tu dirección IP, con una base propia de rangos de IP de Argentina (DB-IP Lite,
+        licencia CC BY 4.0, <em>IP Geolocation by DB-IP</em>, db-ip.com). Solo se usa en ese
+        momento para ordenar los resultados: no guardamos tu dirección IP ni la ciudad estimada,
+        no las asociamos a tu cuenta y no se las enviamos a nadie.</li>
+      <li><strong>Me gusta:</strong> cuando le das Me gusta a una salida clásica o a una
+        rodada, guardamos que lo hiciste, asociado a tu cuenta. La cantidad de Me gusta es
+        pública y otros usuarios pueden ver quién lo dio (tu primer nombre y tu foto de
+        perfil), salvo que haya un bloqueo entre ustedes. Podés quitarlo cuando quieras; se
+        borra también si se elimina la rodada o tu cuenta.</li>
       <li><strong>Texto del buscador de lugares:</strong> lo que escribís en el buscador de
         lugares se envía a openrouteservice (HeiGIT) para obtener las sugerencias y se guarda
         24 horas en nuestro servidor, sin vincularlo a tu cuenta.</li>
@@ -141,7 +153,13 @@
       <li><strong>openrouteservice (HeiGIT)</strong> — búsqueda de lugares (le enviamos el
         texto que escribís y tu ubicación aproximada, redondeada a ~2 km, para ordenar los
         resultados: la de tu teléfono si diste el permiso, o la zona de tu perfil) y cálculo
-        de la ruta de una rodada (le enviamos las coordenadas de sus puntos).</li>
+        de la ruta de una rodada cuando nuestro servidor de ruteo no responde (le enviamos las
+        coordenadas de sus puntos).</li>
+      <li><strong>Servidor de ruteo propio (BRouter)</strong> — calcula la ruta de una rodada
+        y de las salidas clásicas en un servidor nuestro; recibe solo las coordenadas de los
+        puntos, desde nuestro servidor.</li>
+      <li><strong>DB-IP</strong> — base de geolocalización por IP (DB-IP Lite) cargada en
+        nuestra propia base de datos: no le enviamos ningún dato a DB-IP.</li>
       <li><strong>CARTO</strong> — mapas. Para dibujar el mapa de una rodada, tu dispositivo
         pide las imágenes del mapa a sus servidores, que reciben tu dirección IP y la zona del
         mapa que mirás.</li>
@@ -160,7 +178,7 @@
       <a href="eliminar-cuenta.html">Eliminación de cuenta</a> si ya la desinstalaste— se
       eliminan tu perfil, tus Rodemos, tus Connect y todos los mensajes de esas conversaciones
       (incluidos los de la otra persona), las rodadas que organizás junto con su chat grupal
-      y sus inscriptos, tus fotos y tus bloqueos. Los registros técnicos que recibe Sentry no
+      y sus inscriptos, tus Me gusta, tus fotos y tus bloqueos. Los registros técnicos que recibe Sentry no
       se borran con la cuenta: se eliminan según el plazo de retención de nuestro plan de
       Sentry.</p>
 
