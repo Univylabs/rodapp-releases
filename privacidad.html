@@ -77,21 +77,12 @@
         IP ni se la enviamos a nadie, y no asociamos la zona estimada a tu cuenta. Esa zona,
         redondeada (~2 km), se envía a openrouteservice (HeiGIT) para hacer la búsqueda y queda
         24 horas en nuestro servidor junto con el texto buscado, sin vincularla a vos.</li>
-      <li><strong>Me gusta:</strong> cuando le das Me gusta a una salida clásica, a una
-        rodada, a una foto de perfil o a una foto de una salida, guardamos que lo hiciste,
-        asociado a tu cuenta. Quienes pueden ver ese contenido ven la cantidad de Me gusta, pero
-        no quién los dio. La lista de personas (primer nombre y foto de perfil) la ve
-        <strong>solo el dueño</strong>: quien organiza la rodada, quien propuso la salida clásica
-        o quien subió la foto. Podés quitar tu Me gusta cuando quieras; se borra también si se
-        elimina ese contenido o tu cuenta.</li>
-      <li><strong>Fotos de las salidas:</strong> cuando termina una rodada, quienes participaron
-        (las personas anotadas) pueden subir fotos. Las ven <strong>solo los participantes</strong>
-        de esa rodada. Las puede borrar quien las subió y también quien organizó la rodada, y se
-        borran si te bajás de la rodada, si se elimina la rodada o si eliminás tu cuenta. Un
-        participante puede compartir fuera de RodaApp, por ejemplo por WhatsApp, una imagen con la
-        foto de portada de la salida: la app le avisa antes que esa foto sale de RodaApp, y desde
-        ese momento no controlamos quién la ve. Podés subir fotos de la rodada en las que aparezcan quienes participaron, pero no fotos de terceros ajenos a la salida sin su permiso. Si aparecés en una foto, podés reportarla para que se baje; si no usás RodaApp, escribinos a soporte@univylabs.com.</li>
-      <li><strong>Filtro automático de fotos:</strong> a partir de la versión de RodaApp que incorpora las fotos de las salidas, cada foto que subís a tu perfil o a una salida pasa por un filtro automático de Google (Cloud Vision SafeSearch) antes de publicarse. Detecta contenido sexual, sugerente o violento. Le enviamos solo la imagen, sin ubicación ni otros metadatos y sin tu nombre, tu email ni tu identificador de cuenta. Según Google, la procesa en memoria, no la guarda y no la usa para entrenar sus sistemas. Si el filtro detecta ese contenido, rechazamos la foto y no la publicamos. Si el filtro no responde, la foto queda pendiente y no se muestra a nadie más hasta que lo pase. Las fotos que mandás por chat no pasan por este filtro.</li>
+      <li><strong>Me gusta:</strong> cuando le das Me gusta a una salida clásica o a una
+        rodada, guardamos que lo hiciste, asociado a tu cuenta. Todos ven la cantidad de Me gusta,
+        pero no quién los dio. La lista de personas (primer nombre y foto de perfil) la ve
+        <strong>solo el dueño</strong>: quien organiza la rodada o quien propuso la salida clásica.
+        Podés quitar tu Me gusta cuando quieras; se borra también si se elimina la rodada o tu
+        cuenta.</li>
       <li><strong>Texto del buscador de lugares:</strong> lo que escribís en el buscador de
         lugares se envía a openrouteservice (HeiGIT) para obtener las sugerencias y se guarda
         24 horas en nuestro servidor, sin vincularlo a tu cuenta.</li>
@@ -117,8 +108,7 @@
         tal como los grabás: no los transcribimos ni los procesamos con reconocimiento
         de voz ni ningún otro análisis automático de su contenido.</li>
       <li><strong>Identificador de dispositivo:</strong> un token de notificaciones push,
-        para poder enviarte avisos de nuevos Connect, Rodemos, mensajes, tus rodadas y Me gusta.
-        Los avisos de Me gusta van agrupados y los podés desactivar en Privacidad.</li>
+        para poder enviarte avisos de nuevos Connect, Rodemos y mensajes.</li>
       <li><strong>Información técnica y de errores:</strong> errores, rendimiento y registros
         de la app, asociados solo a tu identificador interno de cuenta, sin email, sin nombre,
         sin mensajes y sin dirección IP. Filtramos los datos personales antes de enviarlos. Los
@@ -150,7 +140,7 @@
         las <strong>48 horas</strong> de recibido.</li>
       <li><strong>Con proveedores terceros</strong> que procesan datos por nuestra cuenta y
         bajo nuestras instrucciones, solo para prestarte el servicio: Supabase, Firebase Cloud
-        Messaging, Google Cloud Vision, Sentry, openrouteservice (HeiGIT), CARTO, Open-Meteo y Nominatim (OpenStreetMap).</li>
+        Messaging, Sentry, openrouteservice (HeiGIT), CARTO, Open-Meteo y Nominatim (OpenStreetMap).</li>
     </ul>
     <p><strong>No vendemos tus datos.</strong> No comercializamos tu información personal
       con anunciantes ni terceros con fines publicitarios.</p>
@@ -160,8 +150,7 @@
       <li><strong>Supabase</strong> — base de datos (perfil, Connect, mensajes,
         preferencias), autenticación y almacenamiento de fotos.</li>
       <li><strong>Firebase Cloud Messaging (FCM)</strong>, de Google — notificaciones push
-        (Connect, Rodemos, mensajes, rodadas y Me gusta).</li>
-      <li><strong>Google Cloud Vision (SafeSearch)</strong>, de Google — filtro automático de contenido de las fotos de perfil y de las salidas. Recibe solo la imagen.</li>
+        (nuevos Connect o mensajes).</li>
       <li><strong>Nominatim / OpenStreetMap</strong> — geocoding, para convertir la ciudad
         o zona en coordenadas aproximadas.</li>
       <li><strong>openrouteservice (HeiGIT)</strong> — búsqueda de lugares (le enviamos el
@@ -193,15 +182,14 @@
       <a href="eliminar-cuenta.html">Eliminación de cuenta</a> si ya la desinstalaste— se
       eliminan tu perfil, tus Rodemos, tus Connect y todos los mensajes de esas conversaciones
       (incluidos los de la otra persona), las rodadas que organizás junto con su chat grupal
-      y sus inscriptos, tus Me gusta, tus fotos (las de tu perfil y las que subiste a las salidas, salvo las que se conservan como
-      evidencia de un reporte, ver abajo) y tus bloqueos. Los registros técnicos que recibe Sentry no
+      y sus inscriptos, tus Me gusta, tus fotos y tus bloqueos. Los registros técnicos que recibe Sentry no
       se borran con la cuenta: se eliminan según el plazo de retención de nuestro plan de
       Sentry.</p>
 
     <p>Si eliminás un mensaje para todos, deja de mostrarse en la conversación. Su contenido puede conservarse en nuestros sistemas y usarse como evidencia si alguien lo reporta.</p>
 
     <div class="callout">
-      <span class="callout__title">Excepciones al borrado</span>
+      <span class="callout__title">Dos excepciones al borrado</span>
       Los <strong>reportes</strong> que hiciste o que se hicieron sobre tu cuenta se
       conservan durante <strong>90 días</strong> desde que se crean, para prevenir abusos y
       detectar patrones de mala conducta, ya sin vincularse a una cuenta activa — pasado ese
@@ -209,7 +197,7 @@
       <strong>comportamiento inseguro o riesgoso en un encuentro presencial</strong>: esos no
       tienen plazo fijo y se conservan hasta que completamos una revisión manual. Cuando
       reportás una conversación, además guardamos como evidencia del reporte hasta los
-      últimos 20 mensajes de la otra persona en esa conversación. Cuando reportás una foto de una salida, guardamos esa foto como evidencia del reporte: si quien la subió la borra o elimina su cuenta, deja de verse en la app, pero el archivo se conserva hasta que se elimina el reporte, en los mismos plazos. Mientras tanto la ve solo el equipo de moderación. Y si participaste en el
+      últimos 20 mensajes de la otra persona en esa conversación. Y si participaste en el
       chat grupal de una <strong>rodada organizada por otra persona</strong>, tus mensajes en
       ese chat <strong>se conservan</strong>, mostrando como autor “Usuario eliminado” en
       lugar de tu nombre.
