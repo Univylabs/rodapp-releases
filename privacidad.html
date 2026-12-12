@@ -16,7 +16,7 @@
     <hr class="rule">
 
     <h1>Política de Privacidad</h1>
-    <p class="meta">Última actualización: 11 de diciembre de 2026</p>
+    <p class="meta">Última actualización: 12 de diciembre de 2026</p>
 
     <p>En RodaApp nos tomamos en serio tu privacidad. Esta política explica de forma clara
       qué datos recolectamos, para qué los usamos, con quién los compartimos y qué derechos
@@ -72,14 +72,25 @@
         lugares y la app no nos manda ninguna zona (por ejemplo, si no diste el permiso de
         ubicación y no tenés zona en tu perfil), nuestro servidor estima tu ciudad aproximada a
         partir de tu dirección IP, con una base propia de rangos de IP de Argentina (DB-IP Lite,
-        licencia CC BY 4.0, <em>IP Geolocation by DB-IP</em>, db-ip.com). Solo se usa en ese
-        momento para ordenar los resultados: no guardamos tu dirección IP ni la ciudad estimada,
-        no las asociamos a tu cuenta y no se las enviamos a nadie.</li>
-      <li><strong>Me gusta:</strong> cuando le das Me gusta a una salida clásica o a una
-        rodada, guardamos que lo hiciste, asociado a tu cuenta. La cantidad de Me gusta es
-        pública y otros usuarios pueden ver quién lo dio (tu primer nombre y tu foto de
-        perfil), salvo que haya un bloqueo entre ustedes. Podés quitarlo cuando quieras; se
-        borra también si se elimina la rodada o tu cuenta.</li>
+        licencia CC BY 4.0, <em>IP Geolocation by DB-IP</em>, db-ip.com). Se usa solo para ordenar
+        el buscador de lugares y mostrarte primero los que están cerca. No guardamos tu dirección
+        IP ni se la enviamos a nadie, y no asociamos la zona estimada a tu cuenta. Esa zona,
+        redondeada (~2 km), se envía a openrouteservice (HeiGIT) para hacer la búsqueda y queda
+        24 horas en nuestro servidor junto con el texto buscado, sin vincularla a vos.</li>
+      <li><strong>Me gusta:</strong> cuando le das Me gusta a una salida clásica, a una
+        rodada, a una foto de perfil o a una foto de una salida, guardamos que lo hiciste,
+        asociado a tu cuenta. Quienes pueden ver ese contenido ven la cantidad de Me gusta, pero
+        no quién los dio. La lista de personas (primer nombre y foto de perfil) la ve
+        <strong>solo el dueño</strong>: quien organiza la rodada, quien propuso la salida clásica
+        o quien subió la foto. Podés quitar tu Me gusta cuando quieras; se borra también si se
+        elimina ese contenido o tu cuenta.</li>
+      <li><strong>Fotos de las salidas:</strong> cuando termina una rodada, quienes participaron
+        (las personas anotadas) pueden subir fotos. Las ven <strong>solo los participantes</strong>
+        de esa rodada. Las puede borrar quien las subió y también quien organizó la rodada, y se
+        borran si te bajás de la rodada, si se elimina la rodada o si eliminás tu cuenta. Un
+        participante puede compartir fuera de RodaApp, por ejemplo por WhatsApp, una imagen con la
+        foto de portada de la salida: la app le avisa antes que esa foto sale de RodaApp, y desde
+        ese momento no controlamos quién la ve.</li>
       <li><strong>Texto del buscador de lugares:</strong> lo que escribís en el buscador de
         lugares se envía a openrouteservice (HeiGIT) para obtener las sugerencias y se guarda
         24 horas en nuestro servidor, sin vincularlo a tu cuenta.</li>
@@ -152,7 +163,8 @@
         o zona en coordenadas aproximadas.</li>
       <li><strong>openrouteservice (HeiGIT)</strong> — búsqueda de lugares (le enviamos el
         texto que escribís y tu ubicación aproximada, redondeada a ~2 km, para ordenar los
-        resultados: la de tu teléfono si diste el permiso, o la zona de tu perfil) y cálculo
+        resultados: la de tu teléfono si diste el permiso, la zona de tu perfil o, si no hay ninguna,
+        la estimada por tu dirección IP) y cálculo
         de la ruta de una rodada cuando nuestro servidor de ruteo no responde (le enviamos las
         coordenadas de sus puntos).</li>
       <li><strong>Servidor de ruteo propio (BRouter)</strong> — calcula la ruta de una rodada
@@ -178,7 +190,7 @@
       <a href="eliminar-cuenta.html">Eliminación de cuenta</a> si ya la desinstalaste— se
       eliminan tu perfil, tus Rodemos, tus Connect y todos los mensajes de esas conversaciones
       (incluidos los de la otra persona), las rodadas que organizás junto con su chat grupal
-      y sus inscriptos, tus Me gusta, tus fotos y tus bloqueos. Los registros técnicos que recibe Sentry no
+      y sus inscriptos, tus Me gusta, tus fotos (las de tu perfil y las que subiste a las salidas) y tus bloqueos. Los registros técnicos que recibe Sentry no
       se borran con la cuenta: se eliminan según el plazo de retención de nuestro plan de
       Sentry.</p>
 
