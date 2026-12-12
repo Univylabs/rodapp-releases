@@ -116,7 +116,8 @@
         tal como los grabás: no los transcribimos ni los procesamos con reconocimiento
         de voz ni ningún otro análisis automático de su contenido.</li>
       <li><strong>Identificador de dispositivo:</strong> un token de notificaciones push,
-        para poder enviarte avisos de nuevos Connect, Rodemos y mensajes.</li>
+        para poder enviarte avisos de nuevos Connect, Rodemos, mensajes, tus rodadas y Me gusta.
+        Los avisos de Me gusta van agrupados y los podés desactivar en Privacidad.</li>
       <li><strong>Información técnica y de errores:</strong> errores, rendimiento y registros
         de la app, asociados solo a tu identificador interno de cuenta, sin email, sin nombre,
         sin mensajes y sin dirección IP. Filtramos los datos personales antes de enviarlos. Los
@@ -158,7 +159,7 @@
       <li><strong>Supabase</strong> — base de datos (perfil, Connect, mensajes,
         preferencias), autenticación y almacenamiento de fotos.</li>
       <li><strong>Firebase Cloud Messaging (FCM)</strong>, de Google — notificaciones push
-        (nuevos Connect o mensajes).</li>
+        (Connect, Rodemos, mensajes, rodadas y Me gusta).</li>
       <li><strong>Nominatim / OpenStreetMap</strong> — geocoding, para convertir la ciudad
         o zona en coordenadas aproximadas.</li>
       <li><strong>openrouteservice (HeiGIT)</strong> — búsqueda de lugares (le enviamos el
@@ -190,14 +191,15 @@
       <a href="eliminar-cuenta.html">Eliminación de cuenta</a> si ya la desinstalaste— se
       eliminan tu perfil, tus Rodemos, tus Connect y todos los mensajes de esas conversaciones
       (incluidos los de la otra persona), las rodadas que organizás junto con su chat grupal
-      y sus inscriptos, tus Me gusta, tus fotos (las de tu perfil y las que subiste a las salidas) y tus bloqueos. Los registros técnicos que recibe Sentry no
+      y sus inscriptos, tus Me gusta, tus fotos (las de tu perfil y las que subiste a las salidas, salvo las que se conservan como
+      evidencia de un reporte, ver abajo) y tus bloqueos. Los registros técnicos que recibe Sentry no
       se borran con la cuenta: se eliminan según el plazo de retención de nuestro plan de
       Sentry.</p>
 
     <p>Si eliminás un mensaje para todos, deja de mostrarse en la conversación. Su contenido puede conservarse en nuestros sistemas y usarse como evidencia si alguien lo reporta.</p>
 
     <div class="callout">
-      <span class="callout__title">Dos excepciones al borrado</span>
+      <span class="callout__title">Excepciones al borrado</span>
       Los <strong>reportes</strong> que hiciste o que se hicieron sobre tu cuenta se
       conservan durante <strong>90 días</strong> desde que se crean, para prevenir abusos y
       detectar patrones de mala conducta, ya sin vincularse a una cuenta activa — pasado ese
@@ -205,7 +207,7 @@
       <strong>comportamiento inseguro o riesgoso en un encuentro presencial</strong>: esos no
       tienen plazo fijo y se conservan hasta que completamos una revisión manual. Cuando
       reportás una conversación, además guardamos como evidencia del reporte hasta los
-      últimos 20 mensajes de la otra persona en esa conversación. Y si participaste en el
+      últimos 20 mensajes de la otra persona en esa conversación. Cuando reportás una foto de una salida, guardamos esa foto como evidencia del reporte: si quien la subió la borra o elimina su cuenta, deja de verse en la app, pero el archivo se conserva hasta que se elimina el reporte, en los mismos plazos. Mientras tanto la ve solo el equipo de moderación. Y si participaste en el
       chat grupal de una <strong>rodada organizada por otra persona</strong>, tus mensajes en
       ese chat <strong>se conservan</strong>, mostrando como autor “Usuario eliminado” en
       lugar de tu nombre.
