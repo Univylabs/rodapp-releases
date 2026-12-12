@@ -90,7 +90,8 @@
         borran si te bajás de la rodada, si se elimina la rodada o si eliminás tu cuenta. Un
         participante puede compartir fuera de RodaApp, por ejemplo por WhatsApp, una imagen con la
         foto de portada de la salida: la app le avisa antes que esa foto sale de RodaApp, y desde
-        ese momento no controlamos quién la ve.</li>
+        ese momento no controlamos quién la ve. Podés subir fotos de la rodada en las que aparezcan quienes participaron, pero no fotos de terceros ajenos a la salida sin su permiso. Si aparecés en una foto, podés reportarla para que se baje; si no usás RodaApp, escribinos a soporte@univylabs.com.</li>
+      <li><strong>Filtro automático de fotos:</strong> a partir de la versión de RodaApp que incorpora las fotos de las salidas, cada foto que subís a tu perfil o a una salida pasa por un filtro automático de Google (Cloud Vision SafeSearch) antes de publicarse. Detecta contenido sexual, sugerente o violento. Le enviamos solo la imagen, sin ubicación ni otros metadatos y sin tu nombre, tu email ni tu identificador de cuenta. Según Google, la procesa en memoria, no la guarda y no la usa para entrenar sus sistemas. Si el filtro detecta ese contenido, rechazamos la foto y no la publicamos. Si el filtro no responde, la foto queda pendiente y no se muestra a nadie más hasta que lo pase. Las fotos que mandás por chat no pasan por este filtro.</li>
       <li><strong>Texto del buscador de lugares:</strong> lo que escribís en el buscador de
         lugares se envía a openrouteservice (HeiGIT) para obtener las sugerencias y se guarda
         24 horas en nuestro servidor, sin vincularlo a tu cuenta.</li>
@@ -149,7 +150,7 @@
         las <strong>48 horas</strong> de recibido.</li>
       <li><strong>Con proveedores terceros</strong> que procesan datos por nuestra cuenta y
         bajo nuestras instrucciones, solo para prestarte el servicio: Supabase, Firebase Cloud
-        Messaging, Sentry, openrouteservice (HeiGIT), CARTO, Open-Meteo y Nominatim (OpenStreetMap).</li>
+        Messaging, Google Cloud Vision, Sentry, openrouteservice (HeiGIT), CARTO, Open-Meteo y Nominatim (OpenStreetMap).</li>
     </ul>
     <p><strong>No vendemos tus datos.</strong> No comercializamos tu información personal
       con anunciantes ni terceros con fines publicitarios.</p>
@@ -160,6 +161,7 @@
         preferencias), autenticación y almacenamiento de fotos.</li>
       <li><strong>Firebase Cloud Messaging (FCM)</strong>, de Google — notificaciones push
         (Connect, Rodemos, mensajes, rodadas y Me gusta).</li>
+      <li><strong>Google Cloud Vision (SafeSearch)</strong>, de Google — filtro automático de contenido de las fotos de perfil y de las salidas. Recibe solo la imagen.</li>
       <li><strong>Nominatim / OpenStreetMap</strong> — geocoding, para convertir la ciudad
         o zona en coordenadas aproximadas.</li>
       <li><strong>openrouteservice (HeiGIT)</strong> — búsqueda de lugares (le enviamos el
