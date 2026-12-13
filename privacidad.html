@@ -90,6 +90,15 @@
         encuentro, paradas, pasos y la llegada que cargues (nombre, dirección, ubicación exacta
         en el mapa, hora y nota) son públicos: los ven todos los usuarios de la app, no solo
         los anotados. Cargá solo lugares que quieras compartir (por ejemplo, evitá tu casa).</li>
+      <li><strong>Archivo GPX (opcional):</strong> si subís un archivo GPX, lo leemos en tu
+        teléfono y mandamos a nuestro servidor solo el trazado y la altura, no las fechas ni
+        las horas ni otros datos del archivo. Al publicar la rodada, el recorrido completo es
+        público, incluidos el inicio y el final: no subas uno que empiece o termine en tu
+        casa.</li>
+      <li><strong>Propuestas de salidas clásicas (opcional):</strong> si proponés tu recorrido
+        como salida clásica, lo revisamos antes de mostrarlo. Si lo aprobamos, el nombre, la
+        descripción y el recorrido completo son públicos y cualquiera los puede usar para armar
+        su rodada. No mostramos quién la propuso.</li>
       <li><strong>Nota de la rodada e inteligencia artificial (opcional):</strong> si organizás
         una rodada podés escribir por dónde van. Esa nota es pública: la ven todos los usuarios
         de la app. Si además tocás “Armar mi mapa” y aceptás, enviamos el texto a un servicio de
@@ -169,7 +178,7 @@
         resultados: la de tu teléfono si diste el permiso, la zona de tu perfil o, si no hay ninguna,
         la estimada por tu dirección IP) y cálculo
         de la ruta de una rodada cuando nuestro servidor de ruteo no responde (le enviamos las
-        coordenadas de sus puntos).</li>
+        coordenadas de sus puntos). Para calcular el desnivel, también le enviamos el trazado de los tramos que no traen la altura.</li>
       <li><strong>Servidor de ruteo propio (BRouter)</strong> — calcula la ruta de una rodada
         y de las salidas clásicas en un servidor nuestro; recibe solo las coordenadas de los
         puntos, desde nuestro servidor.</li>
@@ -203,7 +212,7 @@
     <p>Si eliminás un mensaje para todos, deja de mostrarse en la conversación. Su contenido puede conservarse en nuestros sistemas y usarse como evidencia si alguien lo reporta.</p>
 
     <div class="callout">
-      <span class="callout__title">Dos excepciones al borrado</span>
+      <span class="callout__title">Tres excepciones al borrado</span>
       Los <strong>reportes</strong> que hiciste o que se hicieron sobre tu cuenta se
       conservan durante <strong>90 días</strong> desde que se crean, para prevenir abusos y
       detectar patrones de mala conducta, ya sin vincularse a una cuenta activa — pasado ese
@@ -214,7 +223,11 @@
       últimos 20 mensajes de la otra persona en esa conversación. Y si participaste en el
       chat grupal de una <strong>rodada organizada por otra persona</strong>, tus mensajes en
       ese chat <strong>se conservan</strong>, mostrando como autor “Usuario eliminado” en
-      lugar de tu nombre.
+      lugar de tu nombre. Por último, si te aprobamos una <strong>salida clásica</strong>, el
+      nombre, la descripción y el recorrido <strong>siguen publicados</strong> sin ningún
+      vínculo con vos; si querés que la saquemos, escribinos a
+      <a href="mailto:soporte@univylabs.com">soporte@univylabs.com</a>. Las propuestas que
+      todavía no aprobamos se retiran al borrar la cuenta.
     </div>
 
     <div class="cta-block">
