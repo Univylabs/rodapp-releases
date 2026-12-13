@@ -16,7 +16,7 @@
     <hr class="rule">
 
     <h1>Política de Privacidad</h1>
-    <p class="meta">Última actualización: 12 de diciembre de 2026</p>
+    <p class="meta">Última actualización: 13 de diciembre de 2026</p>
 
     <p>En RodaApp nos tomamos en serio tu privacidad. Esta política explica de forma clara
       qué datos recolectamos, para qué los usamos, con quién los compartimos y qué derechos
@@ -90,6 +90,16 @@
         encuentro, paradas, pasos y la llegada que cargues (nombre, dirección, ubicación exacta
         en el mapa, hora y nota) son públicos: los ven todos los usuarios de la app, no solo
         los anotados. Cargá solo lugares que quieras compartir (por ejemplo, evitá tu casa).</li>
+      <li><strong>Nota de la rodada e inteligencia artificial (opcional):</strong> si organizás
+        una rodada podés escribir por dónde van. Esa nota es pública: la ven todos los usuarios
+        de la app. Si además tocás “Armar mi mapa” y aceptás, enviamos el texto a un servicio de
+        inteligencia artificial de Cloudflare (Workers AI), que identifica los lugares que nombrás
+        para armar el recorrido. Cloudflare no conserva el texto después de responder ni lo usa
+        para entrenar modelos. Los lugares que la app no reconoce se buscan en openrouteservice,
+        igual que en el buscador de lugares. Para evitar abusos contamos cuántos mapas armás por
+        día, asociado a tu identificador interno de cuenta; ese contador se borra a los 2 días de
+        tu último uso. No incluyas teléfonos, direcciones particulares ni otros datos personales
+        en la nota.</li>
       <li><strong>Datos deportivos y de actividad física:</strong> peso, altura, horas
         semanales, disciplinas y tu nivel o ritmo. Peso y altura son datos de salud; los
         recolectamos solo para mejorar la calidad del matching, nunca los usamos con fines
@@ -140,7 +150,8 @@
         las <strong>48 horas</strong> de recibido.</li>
       <li><strong>Con proveedores terceros</strong> que procesan datos por nuestra cuenta y
         bajo nuestras instrucciones, solo para prestarte el servicio: Supabase, Firebase Cloud
-        Messaging, Sentry, openrouteservice (HeiGIT), CARTO, Open-Meteo y Nominatim (OpenStreetMap).</li>
+        Messaging, Sentry, openrouteservice (HeiGIT), CARTO, Open-Meteo, Nominatim
+        (OpenStreetMap) y Cloudflare.</li>
     </ul>
     <p><strong>No vendemos tus datos.</strong> No comercializamos tu información personal
       con anunciantes ni terceros con fines publicitarios.</p>
@@ -162,6 +173,9 @@
       <li><strong>Servidor de ruteo propio (BRouter)</strong> — calcula la ruta de una rodada
         y de las salidas clásicas en un servidor nuestro; recibe solo las coordenadas de los
         puntos, desde nuestro servidor.</li>
+      <li><strong>Cloudflare (Workers AI)</strong> — lee la nota de una rodada para armar el
+        mapa, solo si tocás “Armar mi mapa” y aceptás. Recibe el texto de la nota, tu dirección
+        IP y la credencial de tu sesión, que usamos para verificar tu cuenta.</li>
       <li><strong>DB-IP</strong> — base de geolocalización por IP (DB-IP Lite) cargada en
         nuestra propia base de datos: no le enviamos ningún dato a DB-IP.</li>
       <li><strong>CARTO</strong> — mapas. Para dibujar el mapa de una rodada, tu dispositivo
