@@ -7,7 +7,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 SALIDA=.deploy
 rm -rf "$SALIDA" && mkdir -p "$SALIDA"
-cp descargar.html privacidad.html eliminar-cuenta.html style.css "$SALIDA"/
+cp descargar.html privacidad.html eliminar-cuenta.html seguridad-infantil.html style.css "$SALIDA"/
 cp -R img "$SALIDA"/
 # Raíz del dominio → /descargar
 printf '/ /descargar 302\n' > "$SALIDA/_redirects"
